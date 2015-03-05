@@ -28,6 +28,5 @@ QUESTION: _Do we need to install globally with -g?_
 - Deploy using Arc
 - Deploy using slc
 
-### Setting up a load balancer
 
 
