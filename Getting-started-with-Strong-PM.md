@@ -8,6 +8,8 @@ You can deploy apps locally for development and testing.
 
 `npm install -g strongloop`
 
+### Running PM as a transient process
+
 
 ## Remote / production deployment
 
@@ -17,7 +19,7 @@ When you're ready to deploy to production, follow this procedure.
 
 `npm install -save strong-pm`
 
-### Configuring PM as a service
+### Running PM as a service
 
 ### Deploying to PM 
 
