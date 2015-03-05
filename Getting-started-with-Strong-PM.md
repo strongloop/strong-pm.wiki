@@ -17,7 +17,9 @@ When you're ready to deploy to production, follow this procedure.
 
 ### Installation
 
-`npm install -save strong-pm`
+`npm install -g strong-pm`
+
+QUESTION: _Do we need to install globally with -g?_
 
 ### Running PM as a service
 
