@@ -1,4 +1,10 @@
-_This is a working draft_
+_This is a working draft for mini-site_
+
+New features:
+- Local start (Sam)
+- Docker based installation of strong-pm (Ryan)
+- ssh based authentication (Ryan)
+- Non-docker based installation of strong-pm (Ryan)
 
 StrongLoop Process Manager provides:
 
@@ -36,4 +42,3 @@ There’s no need to switch to a separate tool to profile the Node processes you
 
 ### Monitoring and Root Cause Analysis
 No need to switch to yet another interface to get your monitoring done. StrongLoop Arc also delivers APM capabilities like the monitoring of core performance metrics including end-points like MongoDB, Oracle, MySQL and SQL Server plus visibility into Node specific metrics like event loops, including blocked ones.
-
