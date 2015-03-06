@@ -1,10 +1,12 @@
 _This is a working draft for mini-site_
 
-New features:
+Integrate new features:
 - Local start (Sam)
 - Docker based installation of strong-pm (Ryan)
 - ssh based authentication (Ryan)
 - Non-docker based installation of strong-pm (Ryan)
+
+---
 
 StrongLoop Process Manager provides:
 
@@ -19,11 +21,8 @@ The new StrongLoop Process Manager inside of the StrongLoop Arc UI adds producti
 - Multi-machine, multi-process application deployment and runtime control
 - Built-in ngnix load-balancing integration across multiple server deployments to deliver high performance, straight out-of-the-box
 - Monitoring, profiling and root cause analysis tools integrated into the same UI
-Also, StrongLoop Arc can be installed either on-premise or in your cloud of choice – it’s not SaaS
 
-If you are in a DevOps team looking for a single UI that everyone can use to manage the complete API development lifecycle, StrongLoop Arc and it’s new process management capabilities are definitely worth evaluating.
-
-Here’s a breakdown of the features you’ll find available today in StrongLoop Arc’s Process Manager…
+## Features
 
 ### Build and Deploy
 StrongLoop Arc delivers push button build functionality using Git or TAR archives along with the ability to deploy to one or multiple remote servers including automatic rebuilds plus clustering and load balancing at startup.
