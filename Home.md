@@ -1,4 +1,4 @@
-The site structure is based on that of loopback.io:
+The site structure is based on that of [[loopback.io|Http://loopback.io]]:
 
 - [[Home page|Site home page]]: Provides overview and summary of features
 - [[Getting started]]: Walks through process of using PM in dev and prod.
