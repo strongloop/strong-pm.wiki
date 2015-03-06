@@ -1,6 +1,6 @@
 _This is the draft of the new "Getting Started" content for the mini-site._
 
-## Local deployment 
+## Development and testing
 
 You can deploy apps locally for development and testing.
 
@@ -11,9 +11,10 @@ You can deploy apps locally for development and testing.
 ### Running PM as a transient process
 
 
-## Remote / production deployment
+## Production deployment
 
 When you're ready to deploy to production, follow this procedure.
+In general, the production system is assumed to be a Linux system 
 
 ### Installation
 
