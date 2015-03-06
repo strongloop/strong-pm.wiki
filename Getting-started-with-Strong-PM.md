@@ -1,4 +1,4 @@
-_This is the draft of the new "Getting Started" content_
+_This is the draft of the new "Getting Started" content for the mini-site._
 
 ## Local deployment 
 
